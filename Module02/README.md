@@ -55,19 +55,25 @@ We are going to show here notes for Task 1, 2, 3, 4, and 5 to prove
 
 <Inspect and diagnose the core IP plumbing services: ARP, DHCP (DORA), DNS, and NAT.>
 
-**Evidence:** [Task 2](#task-2)
+> We have successfully done our ssh configuration
+
+**Evidence:** [./pictures/Dfhoverlay.jpg](#task-2)
 
 <a id="lg3"></a>
 ### LG3 — `<routing>`
 
 <Flash, configure, administer, and secure an OpenWrt edge router via SSH and the LuCI web interface — from factory firmware to a working pod LAN with a WAN uplink (eduroam, phone tether, or the class Wi-Fi).>
 
+> We have successfully configured the router
+
 **Evidence:** [Task 3](#task-3)
 
 <a id="lg4"></a>
 ### LG4 - `<capture-traffic>`
 
-<Capture traffic at the choke point with tcpdump on the router, and read the dump with Wireshark, tshark, or as text — without needing a second network adapter.>
+<Capture traffic at the choke point with tcpdump on the router, and read the dump with Wireshark, tshark, or as text — without needing a second network adapter.
+
+> We have successfully done it, proof is shown via the screenshot: ./pictures/Wireshark.png
 
 
 <a id="task-1"></a>
