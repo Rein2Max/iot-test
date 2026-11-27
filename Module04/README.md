@@ -1,0 +1,103 @@
+<a id="lg1"></a>
+
+### LG1 — MQTT
+
+Deeply understand the MQTT protocol mechanisms: topic hierarchies, QoS levels, retained messages, and Last Will and Testament (LWT) — and place MQTT against CoAP and HTTP.
+
+We addressed the HTTP baseline and its coupling limits in Task 1. Task 2 covers our MQTT topic design, and the Study log compares MQTT, CoAP and HTTP. The practical QoS, retain and LWT results are still missing.
+
+**Evidence:** [Task 1](#task-1), [Task 2](#task-2), [Study log](#study-log).
+
+<a id="lg2"></a>
+
+### LG2 — Node-RED
+
+Build data pipelines, state machines, and dashboards in **your own Node-RED** on the class host or your laptop.
+
+We demonstrated the HTTP temperature dashboard in Task 1, according to our group notes. The command path and bridge flow referred to in Task 4 still need evidence.
+
+**Evidence:** [Task 1](#task-1) (dashboard), [Task 4](#task-4) (bridge and command path not yet documented).
+
+<a id="lg3"></a>
+
+### LG3 — Integration
+
+Develop event-driven programmatic integration services in **Python using `paho-mqtt` and IoTknit** on a laptop, or in **MicroPython on the router** where the service fits.
+
+We used a Python HTTP sender in Task 1 and discussed the Python environment during the MQTT work in Task 2. This is a step towards event-driven MQTT integration, but the working MQTT service and IoTknit or router-side implementation are not yet documented.
+
+**Evidence:** [Task 1](#task-1) (HTTP sender), [Task 2](#task-2) (environment setup), [Task 4](#task-4) (integration evidence pending).
+
+<a id="lg4"></a>
+
+### LG4 — Decoupling
+
+Experience the power of pub/sub abstraction by swapping simulated/mock devices with physical M5Stack nodes with zero downstream code changes.
+
+We simulated a cooling unit in Task 1 and separated its MQTT topics in Task 2. These tasks address simulation and decoupling. We still need to demonstrate the publisher swap, especially the physical M5Stack swap without downstream code changes.
+
+**Evidence:** [Task 1](#task-1), [Task 2](#task-2), [Task 4](#task-4) (swap evidence pending).
+
+# Task 1
+
+> The sender knows three things that are really the reader's business:
+
+> The transport — that the value travels as an HTTP POST to a specific URL, with json={"temp": ...}.
+> The address — ulno-oldplex04.hsbi01.ulno.mesh:18080/warehouse/temp.
+> The payload shape — the key is temp, the value is a float rounded to 2 decimals.
+
+> That's the coupling. The sender is "a temperature source that happens to speak HTTP-POST-to-that-endpoint-with-that-JSON-key." If any of those three change, the sender breaks — even though the physical fact it's reporting ("it's ~20°C and drifting") hasn't changed.
+
+<a href="lg1">This proves LG1</a>
+<a href="./http-solution.py">HTTP Solution is here:</a>
+
+# Task 2
+## Topic plan
+> Our tree consists of the following elements: cold/ac/env, cold/ac/set, cold/ac/status
+> The tree is something like this:
+cold/ac/env      ← state (telemetry): "it IS 21.3°C right now"
+cold/ac/set      ← command: "make it 22.0°C"
+cold/ac/status   ← state (presence): "device IS online/offline"
+
+> The split looks something like this:
+cold/ac/set	Command	Dashboard → device	Yes (device needs to know target after reboot)
+cold/ac/env	State (measurement)	Device → dashboard	No (stale in seconds)
+cold/ac/status	State (presence)	Device → dashboard	Yes (late subscribers need to know if online)
+## MQTT experiments
+
+<a href ="./mqtt-solution.py">MQTT Solution is here</a>
+
+> The results when pressing Ctrl+C:
+  3.63 °C  power=on
+  3.61 °C  power=on
+  3.77 °C  power=on
+  3.74 °C  power=on
+  3.81 °C  power=on
+  3.87 °C  power=on
+  3.88 °C  power=on
+  3.85 °C  power=on
+  3.98 °C  power=on
+  4.09 °C  power=on
+  4.14 °C  power=on
+  4.06 °C  power=on
+  4.20 °C  power=on
+  4.09 °C  power=on
+  3.98 °C  power=on
+^C1795788490.113 stop
+
+<a href="lg1">This proves LG1</a>
+
+# Task 3
+> CoAP does not need a broker, so communication between devices is direct, with no central hop, and no configuration is required within the same subnet; 
+> but the price is that UDP itself does not guarantee reliability, and every CoAP server that needs to be accessed across networks requires a separate 
+> port forwarding rule—something a broker handles for you.
+
+> 1. CoAP runs on UDP port 5683, and communication between two peers is simply sending UDP packets directly to each other's IP addresses.
+
+<a href="lg1">This proves LG1</a>
+
+# Task 4
+
+<a href ="./"></a>
+
+<a href="lg1">This proves LG1</a>

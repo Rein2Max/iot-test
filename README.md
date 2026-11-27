@@ -2,7 +2,8 @@
 
 Author: <Maksym_Sukhonosov>
 
-My partner is <...>, [portfolio link](https://github.com/.../iot-...)
+My partner is <Julius Zuenkeler>, [portfolio link](https://github.com/.../iot-...)
+My second partner is <Shuofeng Liu> [portfolio link]()
 
 In my team for the final project, I also had the following members:
 - <...>, [portfolio link](https://github.com/partner/iot-portfolio)
