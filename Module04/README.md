@@ -102,6 +102,7 @@ cold/ac/status	State (presence)	Device → dashboard	Yes (late subscribers need 
 > Screenshots that prove the Tasks and the Learning goals can be found here:
 <a href="./pictures/Screenshot10.png"></a>
 <a href="./pictures/Screenshot11.png"></a>
+<a href="./pictures/Screenshot12.png"></a>
 
 > And thus this proves all the learning goals:
 <a href="lg1">LG1</a>
