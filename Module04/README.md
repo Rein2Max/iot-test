@@ -48,7 +48,7 @@ We simulated a cooling unit in Task 1 and separated its MQTT topics in Task 2. T
 
 > That's the coupling. The sender is "a temperature source that happens to speak HTTP-POST-to-that-endpoint-with-that-JSON-key." If any of those three change, the sender breaks — even though the physical fact it's reporting ("it's ~20°C and drifting") hasn't changed.
 
-<a href="lg1">This proves LG1</a>
+<a href="lg1">This proves LG1</a> and <a href="lg2">LG2</a>
 <a href="./http-solution.py">HTTP Solution is here:</a>
 
 # Task 2
@@ -98,6 +98,13 @@ cold/ac/status	State (presence)	Device → dashboard	Yes (late subscribers need 
 
 # Task 4
 
-<a href ="./"></a>
+> Link to the HTTP solution: <a href ="./betterhttp.py">here</a>
+> Screenshots that prove the Tasks and the Learning goals can be found here:
+<a href="./pictures/Screenshot10.png"></a>
+<a href="./pictures/Screenshot11.png"></a>
 
-<a href="lg1">This proves LG1</a>
+> And thus this proves all the learning goals:
+<a href="lg1">LG1</a>
+<a href="lg2">LG2</a>
+<a href="lg3">LG3</a>
+<a href="lg4">LG4</a> 
