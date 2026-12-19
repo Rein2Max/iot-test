@@ -42,13 +42,15 @@
 
 <a id="task-2"></a>
 ## Task 2 — `<Quickstart, in parallel>`
-
+> The task was successfully finished - we flashed all the necessities into our M5Sticks
 **Proves:** [LG2](#lg2)
 
 <What you did, why, and the evidence.>
 
 <a id="task-3"></a>
 ## Task 3 — `<Judge the frameworks>`
+
+> I tested MicroPython - the main problem isn't even speed - it is the difficulty of setting it up as it is so unintuitive, the main idea of this framework is to make small projects, but to set the Micropython itself is already way too much hassle.
 
 **Proves:** [LG3](#lg3), [LG4](#lg4)
 
@@ -58,10 +60,12 @@
 
 **Proves:** [LG3](#lg3), [LG4](#lg4)
 
-<What you did, why, and the evidence.>
+> Motor via M5Stick in Micropython must work
+> Weights via M5Stick must work
+> Camera that works via Java Framework
+Our team final project repository is [here](https://github.com/martin11110365-hub/katzenfutter-automat.git)
 
 ## Reflection
-
-Copy [the reflection template](https://github.com/iotempire/iot-portfolio-template/blob/main/Reflections/TEMPLATE.md) to `Reflections/refNN.md` (from a module folder: `../Reflections/TEMPLATE.md`) and write your entry there.
+<a href="/Reflections/ref07.md">see ref07.md</a>
 
 > A module can span several sessions; link each reflection that belongs to this module.
