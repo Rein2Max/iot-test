@@ -6,11 +6,11 @@ My partner is Julius Zuenkeler, [portfolio link](https://github.com/tiefkuehlpiz
 My second partner is Shuofeng Liu [portfolio link](https://github.com/LiuShuofeng03/net-iot-hsbi-2026-portfolio)
 
 In my team for the final project, I also had the following members:
-- Kelvin Franke, [portfolio link](https://github.com/partner/iot-portfolio)
-- Martin Schmidt, [portfolio link](https://github.com/martin11110365-hub/katzenfutter-automat)
 - Julius Zuenkeler, [portfolio link](https://github.com/tiefkuehlpizzakoch/net-iot-hsbi-2026-portfolio)
 - Shuofeng Liu, [portfolio link](https://github.com/LiuShuofeng03/net-iot-hsbi-2026-portfolio)
-- Robin Timmerman, [portfolio link](https://github.com/partner/iot-portfolio)
+- Kelvin Franke, (Foreign Pod)
+- Martin Schmidt, (Foreign Pod)
+- Robin Timmerman, (Foreign Pod)
 
 Our team final project repository is [here](https://github.com/martin11110365-hub/katzenfutter-automat.git)
 
